@@ -1,0 +1,142 @@
+/* Selectores de elemento: reinicio y estructura global */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #e2e8f0;
+  color: #1e293b;
+  padding: 16px;
+}
+
+h1 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+/* Selectores de clase e id: contenedor y pantalla */
+.calculadora {
+  width: 340px;
+  background-color: #1b2a41;
+  border: 2px solid #0f172a;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 18px 35px rgba(15, 23, 42, 0.28);
+}
+
+#titulo {
+  color: #f8fafc;
+}
+
+.pantalla-contenedor {
+  background-color: #f1f5f9;
+  border: 2px solid #334155;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 18px;
+}
+
+#operacion-previa {
+  min-height: 20px;
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 0.9rem;
+  color: #475569;
+  text-align: right;
+}
+
+#pantalla {
+  width: 100%;
+  border: none;
+  background-color: transparent;
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0f172a;
+  text-align: right;
+  outline: none;
+}
+
+/* Cuadrícula y estilos base de botones */
+.botones {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  font-family: "Segoe UI", Arial, sans-serif;
+  cursor: pointer;
+}
+
+.btn {
+  height: 54px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  transition: background-color 0.15s ease, transform 0.08s ease;
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+/* Colores de fondo y texto por tipo de botón */
+.btn-numero {
+  background-color: #334155;
+  color: #f8fafc;
+  border-color: #475569;
+}
+
+.btn-numero:hover {
+  background-color: #475569;
+}
+
+.btn-cero {
+  grid-column: span 2;
+}
+
+.btn-operador {
+  background-color: #2b6cb0;
+  color: #ffffff;
+  border-color: #1e4e8c;
+  font-size: 1.35rem;
+}
+
+.btn-operador:hover {
+  background-color: #3182ce;
+}
+
+#btn-limpiar {
+  grid-column: span 3;
+  background-color: #b91c1c;
+  color: #ffffff;
+  border-color: #991b1b;
+  font-size: 1rem;
+  letter-spacing: 0.4px;
+}
+
+#btn-limpiar:hover {
+  background-color: #dc2626;
+}
+
+#btn-resultado {
+  background-color: #0f766e;
+  color: #ffffff;
+  border-color: #115e59;
+  font-size: 1.4rem;
+}
+
+#btn-resultado:hover {
+  background-color: #0d9488;
+}
